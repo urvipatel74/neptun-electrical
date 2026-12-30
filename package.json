@@ -1,0 +1,23 @@
+{
+  "name": "neptun-electrical",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Neptun Electrical Services — static HTML, Tailwind CSS v4 and vanilla JavaScript website.",
+  "scripts": {
+    "build:css": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/css/style.css --minify",
+    "watch:css": "tailwindcss -i ./assets/src/css/tailwind.css -o ./assets/css/style.css --watch",
+    "build:js": "node ./assets/src/bundle.mjs",
+    "build": "npm run build:css && npm run build:js",
+    "format": "prettier --write \"*.html\" \"assets/src/**/*.{js,mjs,css}\""
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "esbuild": "^0.25.0",
+    "prettier": "^3.5.0",
+    "tailwindcss": "^4.1.0"
+  },
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "lenis": "^1.1.20"
+  }
+}

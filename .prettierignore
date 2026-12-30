@@ -1,0 +1,6 @@
+node_modules
+package-lock.json
+assets/css/style.css
+assets/js/theme.js
+assets/js/vendor
+assets/img

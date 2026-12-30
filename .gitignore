@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & local secrets
+.env
+.env.*
+
+# Vercel local cache
+.vercel/
+
+# Logs & editor temp files
+*.log
+*.swp
+*~
